@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>María Zambrano: Ortega y la generación del 27</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+
+        :root {
+            --bg-primary: #FAF9F5;
+            --bg-secondary: #F0EDE6;
+            --bg-card: #FFFFFF;
+            --text-primary: #2D2B28;
+            --text-secondary: #6B6560;
+            --text-tertiary: #9B9590;
+            --accent: #D97757;
+            --accent-light: rgba(217, 119, 87, 0.08);
+            --border: rgba(0, 0, 0, 0.07);
+            --border-hover: rgba(0, 0, 0, 0.15);
+            --shadow-md: 0 3px 12px rgba(0,0,0,0.07), 0 1px 3px rgba(0,0,0,0.04);
+            --radius: 14px;
+            --radius-sm: 8px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6; min-height: 100vh; font-size: 16px;
+        }
+
+        /* HEADER — solo marca + botón de volver, SIN el nombre de la época (para no duplicar el título) */
+        .header {
+            background: var(--bg-primary); border-bottom: 1px solid var(--border);
+            position: sticky; top: 0; z-index: 100;
+            backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+        }
+        .header-inner {
+            max-width: 1280px; margin: 0 auto; padding: 18px 20px;
+            display: flex; align-items: center; justify-content: space-between; gap: 16px;
+        }
+        .logo-icon {
+            width: 40px; height: 40px; background: var(--accent);
+            border-radius: 12px; display: flex; align-items: center;
+            justify-content: center; color: white; font-weight: 700; font-size: 17px; flex-shrink: 0;
+        }
+        .back-btn {
+            display: inline-flex; align-items: center; gap: 10px;
+            font-size: 13px; font-weight: 500; color: var(--text-secondary);
+            background: var(--bg-secondary); padding: 10px 18px; border-radius: 24px;
+            text-decoration: none; transition: all 0.2s ease; border: 1px solid transparent;
+        }
+        .back-btn:hover { color: var(--accent); border-color: var(--border-hover); }
+
+        /* HERO — título único de la página, arriba del todo, con la tipografía redondeada */
+        .main { max-width: 1200px; margin: 0 auto; padding: 56px 20px 90px; }
+        .hero { margin: 0 auto 48px; max-width: 720px; text-align: center; }
+        .hero-title {
+            font-family: 'Fredoka', 'DM Sans', sans-serif;
+            font-weight: 600;
+            font-size: clamp(34px, 6vw, 60px);
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+            line-height: 1.08;
+            margin-bottom: 20px;
+        }
+        .era-century {
+            display: inline-flex; align-items: center; justify-content: center;
+            font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 14px;
+            color: #fff; background: var(--accent); padding: 7px 20px; border-radius: 999px;
+            letter-spacing: 0.02em; margin-bottom: 24px;
+        }
+        .era-desc { color: var(--text-secondary); font-size: 16px; line-height: 1.75; }
+
+        .main { max-width: 860px; }
+        .box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-md); padding: 28px; margin-bottom: 24px; }
+        .box h2 { font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 22px; color: var(--accent); margin-bottom: 14px; line-height: 1.25; }
+        .box p { margin-bottom: 12px; }
+        .box ul, .box ol { padding-left: 22px; }
+        .box li { margin-bottom: 8px; }
+        .box p:last-child, .box li:last-child { margin-bottom: 0; }
+        .box a { color: var(--accent); }
+        .table-wrap { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 15px; }
+        th, td { border: 1px solid var(--border-hover); padding: 10px 12px; text-align: left; vertical-align: top; }
+        th { background: var(--accent); color: #fff; }
+        td:first-child { background: var(--accent-light); font-weight: 600; }
+        .footer { max-width: 1280px; margin: 0 auto; padding: 24px 20px; border-top: 1px solid var(--border); text-align: center; }
+        .footer p { font-size: 13px; color: var(--text-tertiary); }
+        @media (max-width: 640px) { .header-inner { padding: 14px 16px; } .main { padding: 40px 16px 70px; } .box { padding: 20px; } }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <div class="logo-icon">φ</div>
+        <a class="back-btn" href="index.html">← Volver a Filosofía Contemporánea</a>
+    </div>
+</header>
+
+<main class="main">
+    <div class="hero">
+        <h1 class="hero-title">María Zambrano</h1>
+        <div><span class="era-century">1904 – 1991</span></div>
+        <p class="era-desc">Hija intelectual de Ortega y Gasset, hermana de la generación del 27.</p>
+    </div>
+
+    <section class="box">
+        <h2>Una filósofa entre dos familias</h2>
+        <p>María Zambrano nació en Vélez-Málaga en 1904 y murió en Madrid en 1991. Sus padres fueron Blas Zambrano y Araceli Alarcón, ambos maestros. Los títulos de «hija» y «hermana» son aquí una <strong>metáfora</strong>: de Ortega recibe la formación filosófica; con los poetas del 27 comparte edad, amistad, sensibilidad y destino histórico.</p>
+    </section>
+
+    <section class="box">
+        <h2>Hija intelectual de Ortega y Gasset</h2>
+        <p>En la Universidad Central de Madrid fue alumna de Ortega, Zubiri y García Morente, y participó en la tertulia de la <em>Revista de Occidente</em>. De su maestro hereda una idea central: la razón no puede separarse de la vida concreta (<strong>razón vital</strong>).</p>
+        <p>Pero Zambrano quiere llegar más lejos: a lo que la razón tradicional deja fuera (el sentir, los sueños, lo sagrado). Su ensayo <em>Hacia un saber sobre el alma</em> (1934) marca ese camino, que la conducirá a la <strong>razón poética</strong>. Según contó ella, Ortega le reprochó que, sin haber llegado todavía donde estaba él, ya quisiera ir más allá.</p>
+        <p>Fue, por tanto, una discípula fiel y heterodoxa: nunca renegó de su maestro, pero no se limitó a repetirlo.</p>
+    </section>
+
+    <section class="box">
+        <h2>Hermana de la generación del 27</h2>
+        <ul>
+            <li><strong>Amistades:</strong> mantuvo relación cercana con Luis Cernuda, Emilio Prados, Jorge Guillén o Rosa Chacel.</li>
+            <li><strong>Compromiso:</strong> apoyó la Segunda República y participó en las Misiones Pedagógicas, que llevaban la cultura a los pueblos.</li>
+            <li><strong>Revistas:</strong> colaboró en <em>Revista de Occidente</em>, <em>Cruz y Raya</em> y <em>Hora de España</em>.</li>
+            <li><strong>Pensamiento y poesía:</strong> en <em>Filosofía y poesía</em> (1939) defiende que ambas, separadas desde Platón, deben reencontrarse.</li>
+            <li><strong>Exilio:</strong> como muchos de su generación, salió de España en 1939. No regresó hasta 1984. Recibió el Premio Cervantes en 1988.</li>
+        </ul>
+    </section>
+
+    <section class="box">
+        <h2>De la razón vital a la razón poética</h2>
+        <div class="table-wrap">
+            <table>
+                <tr><th></th><th>Ortega y Gasset</th><th>María Zambrano</th></tr>
+                <tr><td>Propuesta</td><td>Razón vital e histórica</td><td>Razón poética</td></tr>
+                <tr><td>Qué busca</td><td>Comprender la vida en su circunstancia</td><td>Escuchar también las «entrañas», lo oculto de la vida</td></tr>
+                <tr><td>Estilo</td><td>Claridad del concepto</td><td>Metáfora, símbolo y revelación</td></tr>
+                <tr><td>Imagen</td><td>«La claridad es la cortesía del filósofo»</td><td>El «claro del bosque», que no se busca: se encuentra</td></tr>
+            </table>
+        </div>
+    </section>
+
+    <section class="box">
+        <h2>Para pensar</h2>
+        <ol>
+            <li>¿Por qué se puede decir que Zambrano es hija de Ortega y, a la vez, que se emancipa de él?</li>
+            <li>¿Puede un poema enseñar algo que un razonamiento no alcanza? Pon un ejemplo.</li>
+            <li>¿Cómo influyó el exilio en su forma de entender la filosofía?</li>
+        </ol>
+    </section>
+
+    <section class="box">
+        <p>Para profundizar: <a href="https://pacofilo.github.io/maria-zambrano/">María Zambrano y la razón poética</a>.</p>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>Materiales elaborados por Francisco Jiménez Amor · Dpto. de Filosofía · IES Alquipir de Cehegín</p>
+</footer>
+</body>
+</html>
