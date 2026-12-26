@@ -137,10 +137,13 @@
     <section class="grupo">
         <h2>Su vida y sus libros</h2>
         <div class="paneles">
-            <a class="panel" href="zambrano/biografia.html" style="--c:#8C3B4F">
-                <svg viewBox="0 0 120 100" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 74q16-34 36-20t30-16 26-14" stroke-dasharray="1 7"/><circle cx="14" cy="76" r="5"/><circle cx="50" cy="55" r="5"/><path d="M104 40c-9-10-13-15-13-21a13 13 0 0 1 26 0c0 6-4 11-13 21z"/><circle cx="104" cy="19" r="4"/></svg>
+            <div style="position:relative;display:flex">
+                <a class="panel" href="zambrano/biografia.html" style="--c:#8C3B4F;flex:1">
+                <video aria-label="Retrato animado de María Zambrano (generado con IA)" autoplay muted loop playsinline preload="auto" poster="zambrano/biografia-video.jpg" style="display:block;width:100%;height:220px;object-fit:contain;background:var(--c);padding:10px 0"><source src="zambrano/biografia-video.mp4" type="video/mp4"></video>
                 <span class="panel-body"><span class="panel-title">Biografía, con referencias</span><span class="panel-desc">Dónde y cómo vivió, según los especialistas, con la bibliografía lista para citar.</span></span>
             </a>
+                <button type="button" aria-label="Activar el sonido" aria-pressed="false" onclick="const v=this.parentNode.querySelector('video');v.muted=!v.muted;v.play();this.textContent=v.muted?'🔇':'🔊';this.setAttribute('aria-pressed',!v.muted);this.setAttribute('aria-label',v.muted?'Activar el sonido':'Silenciar')" style="position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.45);font-size:17px;cursor:pointer;z-index:1">🔇</button>
+            </div>
             <div style="position:relative;display:flex">
                 <a class="panel" href="zambrano/emilio-prados-el-poeta-que-se-quiso-borrar.html" style="--c:#2F6F73;flex:1">
                     <video aria-label="Emilio Prados saludando (generado con IA)" autoplay muted loop playsinline preload="auto" poster="zambrano/emilio-prados.jpg?v=2" style="display:block;width:100%;height:220px;object-fit:contain;background:var(--c);padding:10px 0"><source src="zambrano/emilio-prados.mp4?v=2" type="video/mp4"></video>
@@ -148,10 +151,13 @@
             </a>
                 <button type="button" aria-label="Activar el sonido" aria-pressed="false" onclick="const v=this.parentNode.querySelector('video');v.muted=!v.muted;v.play();this.textContent=v.muted?'🔇':'🔊';this.setAttribute('aria-pressed',!v.muted);this.setAttribute('aria-label',v.muted?'Activar el sonido':'Silenciar')" style="position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.45);font-size:17px;cursor:pointer;z-index:1">🔇</button>
             </div>
-            <a class="panel" href="zambrano/filosofia-y-poesia-resumen-y-guia.html" style="--c:#B8860B">
-                <svg viewBox="0 0 120 100" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 26h46v56H28zM40 38h22M40 48h22M40 58h14"/><path d="M80 32h12v56H38"/></svg>
+            <div style="position:relative;display:flex">
+                <a class="panel" href="zambrano/filosofia-y-poesia-resumen-y-guia.html" style="--c:#B8860B;flex:1">
+                <video aria-label="Portada animada de Filosofía y poesía (generado con IA)" autoplay muted loop playsinline preload="auto" poster="zambrano/filosofia-y-poesia-video.jpg" style="display:block;width:100%;height:220px;object-fit:contain;background:var(--c);padding:10px 0"><source src="zambrano/filosofia-y-poesia-video.mp4" type="video/mp4"></video>
                 <span class="panel-body"><span class="panel-title">Filosofía y poesía: resumen y guía</span><span class="panel-desc">Todo junto: el resumen en negro y, en azul, la guía para entenderlo.</span></span>
             </a>
+                <button type="button" aria-label="Activar el sonido" aria-pressed="false" onclick="const v=this.parentNode.querySelector('video');v.muted=!v.muted;v.play();this.textContent=v.muted?'🔇':'🔊';this.setAttribute('aria-pressed',!v.muted);this.setAttribute('aria-label',v.muted?'Activar el sonido':'Silenciar')" style="position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.45);font-size:17px;cursor:pointer;z-index:1">🔇</button>
+            </div>
             <a class="panel" href="zambrano/claros-del-bosque.html" style="--c:#4A9D6E">
                 <svg viewBox="0 0 120 100" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 84V40M22 40l-12 22h24zM98 84V40M98 40L86 62h24zM40 84V30M40 30L30 50h20zM80 84V30M80 30L70 50h20zM8 86h104"/><circle cx="60" cy="42" r="7"/></svg>
                 <span class="panel-body"><span class="panel-title">Claros del bosque</span><span class="panel-desc">Análisis del libro en el que Zambrano practica la razón poética.</span></span>
