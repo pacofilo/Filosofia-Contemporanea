@@ -158,10 +158,13 @@
             </a>
                 <button type="button" aria-label="Activar el sonido" aria-pressed="false" onclick="const v=this.parentNode.querySelector('video');v.muted=!v.muted;v.play();this.textContent=v.muted?'🔇':'🔊';this.setAttribute('aria-pressed',!v.muted);this.setAttribute('aria-label',v.muted?'Activar el sonido':'Silenciar')" style="position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.45);font-size:17px;cursor:pointer;z-index:1">🔇</button>
             </div>
-            <a class="panel" href="zambrano/claros-del-bosque.html" style="--c:#4A9D6E">
-                <svg viewBox="0 0 120 100" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 84V40M22 40l-12 22h24zM98 84V40M98 40L86 62h24zM40 84V30M40 30L30 50h20zM80 84V30M80 30L70 50h20zM8 86h104"/><circle cx="60" cy="42" r="7"/></svg>
+            <div style="position:relative;display:flex">
+                <a class="panel" href="zambrano/claros-del-bosque.html" style="--c:#4A9D6E;flex:1">
+                <video aria-label="Claro en un bosque con niebla (generado con IA)" autoplay muted loop playsinline preload="auto" poster="zambrano/claros-video.jpg" style="display:block;width:100%;height:220px;object-fit:contain;background:var(--c);padding:10px 0"><source src="zambrano/claros-video.mp4" type="video/mp4"></video>
                 <span class="panel-body"><span class="panel-title">Claros del bosque</span><span class="panel-desc">Análisis del libro en el que Zambrano practica la razón poética.</span></span>
             </a>
+                <button type="button" aria-label="Activar el sonido" aria-pressed="false" onclick="const v=this.parentNode.querySelector('video');v.muted=!v.muted;v.play();this.textContent=v.muted?'🔇':'🔊';this.setAttribute('aria-pressed',!v.muted);this.setAttribute('aria-label',v.muted?'Activar el sonido':'Silenciar')" style="position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.45);font-size:17px;cursor:pointer;z-index:1">🔇</button>
+            </div>
         </div>
     </section>
     <section class="grupo">
