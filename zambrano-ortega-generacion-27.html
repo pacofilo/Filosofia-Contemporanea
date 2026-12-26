@@ -206,10 +206,13 @@
             </a>
                 <button type="button" aria-label="Activar el sonido" aria-pressed="false" onclick="const v=this.parentNode.querySelector('video');v.muted=!v.muted;v.play();this.textContent=v.muted?'🔇':'🔊';this.setAttribute('aria-pressed',!v.muted);this.setAttribute('aria-label',v.muted?'Activar el sonido':'Silenciar')" style="position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.45);font-size:17px;cursor:pointer;z-index:1">🔇</button>
             </div>
-            <a class="panel" href="zambrano/zambrano-y-los-poetas-del-27.html" style="--c:#3F6B8A">
-                <svg viewBox="0 0 120 100" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 20h52v32H38L26 64V52H14zM106 42v32H94v12L82 74H54V60M76 42h30M26 32h28M26 41h18M66 58h28"/></svg>
+            <div style="position:relative;display:flex">
+                <a class="panel" href="zambrano/zambrano-y-los-poetas-del-27.html" style="--c:#3F6B8A;flex:1">
+                <video aria-label="Mujer con un gato negro en brazos (generado con IA)" autoplay muted loop playsinline preload="auto" poster="zambrano/poetas-27-video.jpg" style="display:block;width:100%;height:220px;object-fit:contain;background:var(--c);padding:10px 0"><source src="zambrano/poetas-27-video.mp4" type="video/mp4"></video>
                 <span class="panel-body"><span class="panel-title">Zambrano y los poetas del 27</span><span class="panel-desc">¿Quién influyó en quién? Prados, Altolaguirre, Cernuda y Lorca, según los especialistas.</span></span>
             </a>
+                <button type="button" aria-label="Activar el sonido" aria-pressed="false" onclick="const v=this.parentNode.querySelector('video');v.muted=!v.muted;v.play();this.textContent=v.muted?'🔇':'🔊';this.setAttribute('aria-pressed',!v.muted);this.setAttribute('aria-label',v.muted?'Activar el sonido':'Silenciar')" style="position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.45);font-size:17px;cursor:pointer;z-index:1">🔇</button>
+            </div>
             <a class="panel" href="zambrano/el-exilio-del-27.html" style="--c:#4A5A78">
                 <svg viewBox="0 0 120 100" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 82V34l22-16 22 16v48zM38 82V56h12v26"/><path d="M76 82h24V60H76zM82 60v-6h12v6M82 60v22M94 60v22"/></svg>
                 <span class="panel-body"><span class="panel-title">El exilio del 27: irse o quedarse</span><span class="panel-desc">El destierro, el exilio interior y por qué se criticó a Ortega cuando murió.</span></span>
